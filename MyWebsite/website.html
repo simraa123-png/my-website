@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simraa | Web Developer</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        .navbar {
+            background: #020617;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: #38bdf8;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #94a3b8;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #38bdf8;
+            border: none;
+            color: black;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 20px;
+            font-size: 35px;
+        }
+
+        /* 🔥 UPDATED ABOUT SECTION */
+        .about {
+            max-width: 700px;
+            margin: auto;
+            font-size: 24px;     /* font bada */
+            line-height: 1.8;    /* spacing achi */
+            color: #cbd5f5;
+            font-weight: 500;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 15px;
+            display: inline-block;
+            width: 250px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Hi, I'm Simraa 👋</h1>
+        <p>Aspiring Web Developer | Building modern and responsive websites</p>
+        <button class="btn" onclick="showMessage()">Let's Connect</button>
+    </div>
+
+    <!-- About -->
+    <div class="section" id="about">
+        <h2>👩‍💻 About Me</h2>
+        <p class="about">
+            I am a passionate web development intern currently gaining hands-on experience in building websites using HTML, CSS, and JavaScript.
+            I enjoy creating clean, user-friendly, and modern web designs that provide a great user experience.
+        </p>
+    </div>
+
+    <!-- Skills -->
+    <div class="section" id="skills">
+        <h2>💻 My Skills</h2>
+
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Responsive Design</div>
+    </div>
+
+    <!-- Projects -->
+    <div class="section" id="projects">
+        <h2>🚀 My Projects</h2>
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Designed and developed a personal portfolio website.</p>
+        </div>
+
+        <div class="card">
+            <h3>Landing Page</h3>
+            <p>Created a responsive landing page using HTML & CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mini JavaScript Project</h3>
+            <p>Built an interactive button using JavaScript.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        ©️ 2026 Simraa | Web Development Intern
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Thanks for visiting my portfolio 🚀");
+        }
+    </script>
+
+</body>
+</html>
